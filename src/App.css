@@ -1,0 +1,36 @@
+.main-page{
+  align-items: center;
+  display:absolute;
+  margin: 50px 20px 50px 20px;
+  text-align: center;
+}
+body{
+  background-color : #d8a790;
+}
+
+ul {
+  list-style-type: none;
+  width: 1000px;
+  margin-left: 190px;
+  padding: 0;
+  overflow: hidden;
+  background-color: #d8a790;
+}
+
+li {
+  float: left;
+  justify-content: space-between;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* Change the link color to #111 (black) on hover */
+li a:hover {
+  background-color: #764b36;
+}

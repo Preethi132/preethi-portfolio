@@ -1,0 +1,36 @@
+.home-page-container{
+    height: 250px;
+    width: 1000px;
+    background-color: #d8a790;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 10px;
+}
+#preethi{
+    border-radius: 50%;
+    image-orientation: center;
+}
+.home-page{
+    align-items: center;
+}
+.component-box{
+    display:flex;
+    flex-direction: row;
+    justify-content:center;
+
+}
+#box{
+    height : 200px;
+    width : 200px;
+    border: 2px #764b36 solid;
+    background-color: #764b36;
+    margin-right: 15px;
+    padding: 15px;
+    border-radius: 50%;
+    transition: transform .2s;   
+}
+
+#box:hover{
+    transform: scale(1.5);
+}

@@ -1,0 +1,38 @@
+.about-page {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .home-page-container {
+    display: flex;
+    flex-direction: row;
+    height: fit-content;
+    align-items: center;
+    justify-content: center;
+    background: #764b36;
+    border-radius: 12px;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  #preethi {
+    border-radius: 50%;
+    margin-right: 20px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  }
+  
+  #preethi:hover {
+    transform: scale(1.15);
+    box-shadow: 0px 8px 25px rgb(0, 0, 0);
+  }
+
+  #objective-text-area {
+    max-width: 600px;
+    text-align: center;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: rgba(223, 214, 214, 0.883);
+
+  }
